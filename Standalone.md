@@ -1,6 +1,6 @@
 # Installation for Zotero standalone
 
-Installation of the `zotelo` extension in emacs is exactly the same for [Zotero standalone](https://www.zotero.org/download/) as [it is](https://github.com/vspinu/zotelo#installation) for the Zotero plugin to Firefox.  The easiest way is just to run `M-x list-packages RET`, find `zotelo` in the list, mark it for installation with `i`, and execute that action with `x`.  Then add something like
+Installation of the emacs part of the `zotelo` extension is exactly the same for [Zotero standalone](https://www.zotero.org/download/) as [it is](https://github.com/vspinu/zotelo#installation) for the Zotero plugin to Firefox.  The easiest way is just to run `M-x list-packages RET`, find `zotelo` in the list, mark it for installation with `i`, and execute that action with `x`.  Then add something like
 
 ```lisp
 (add-hook 'TeX-mode-hook 'zotelo-minor-mode)
